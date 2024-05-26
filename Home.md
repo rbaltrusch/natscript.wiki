@@ -1,1 +1,1 @@
-Welcome to the python_interpreter wiki!
+Welcome to the natscript wiki!
